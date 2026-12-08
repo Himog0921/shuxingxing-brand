@@ -1,0 +1,41 @@
+<!-- @dsCard height=300 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:var(--paper)}
+.wrap{position:relative;width:960px;height:300px;overflow:hidden;background:var(--paper)}
+svg{position:absolute;left:0;top:0}
+.blue{fill:var(--blue)} .ink{fill:var(--ink)} .star{fill:var(--star)} .red{fill:var(--red)} .orange{fill:var(--orange)} .dots{fill:var(--blue)}
+.ring{fill:none;stroke:var(--star);stroke-width:32px}
+.sm{rx:var(--radius-sm)} .pill{rx:20px}
+.text{position:absolute;left:48px;bottom:48px;width:420px}
+.name{font-family:var(--font-sans);font-weight:900;font-size:120px;line-height:.95;color:var(--ink);letter-spacing:.02em}
+.tag{margin-top:16px;font-family:var(--font-sans);font-size:14px;line-height:1.5;color:var(--ink-muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<svg width="960" height="300" viewBox="0 0 960 300" aria-hidden="true">
+<!-- blocks: blue 360x300 slab (bleeds top/right) · red 120x132 (radius-sm) · orange pill 80x40 · star disc r104 with a misregistered blue halftone ring
+     arrangement: one tall slab with satellites right of x=480; a yellow moon overprints the slab edge like a riso misregistration
+     pattern: literal motif — the ☉ ring + red star from the 星 glyph, plus one halftone dot field (the logo's dotted shadow), 5px pitch
+     scales: space-2 16, space-3 24, space-4 48; radius-sm 8, radius-pill -->
+<defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle class="dots" cx="3" cy="3" r="2"></circle></pattern></defs>
+<rect class="blue" x="600" y="0" width="360" height="300"></rect>
+<rect class="red sm" x="512" y="168" width="120" height="132"></rect>
+<rect class="orange pill" x="848" y="232" width="80" height="40"></rect>
+<circle cx="760" cy="152" r="104" fill="url(#ht)"></circle>
+<circle class="star" cx="744" cy="136" r="104"></circle>
+<circle class="ring" cx="744" cy="136" r="52" style="stroke:var(--paper)"></circle>
+<circle class="red" cx="744" cy="136" r="18"></circle>
+</svg>
+<div class="text">
+<div class="name">数星星</div>
+<div class="tag">让每个孩子，都找到进入文字的方式。</div>
+</div>
+</div>
+</body>
+</html>

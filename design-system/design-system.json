@@ -1,0 +1,252 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "at": "2026-11-26T07:05:00Z",
+  "v": 1
+ },
+ "title": "数星星 品牌视觉库",
+ "namespace": "ShuXingXing",
+ "libraries": [],
+ "sections": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "groups": [
+  "Logos",
+  "Mascot",
+  "Social",
+  "Print"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "wordmark.svg",
+    "wordmark-stacked.svg",
+    "mark.svg",
+    "slogan-lettering.png",
+    "wordmark-1color-ink.svg",
+    "wordmark-1color-paper.svg",
+    "icon-solid-ink.svg",
+    "icon-solid-paper.svg",
+    "brand-palette.png"
+   ],
+   "files": {
+    "wordmark.svg": {
+     "name": "wordmark.svg",
+     "blob": "a8155cb3c756e3ac9097c53d57056387",
+     "size": 60188,
+     "type": "image/svg+xml"
+    },
+    "wordmark-stacked.svg": {
+     "name": "wordmark-stacked.svg",
+     "blob": "c0a5ce8d7242db056290f62bcc2a6f47",
+     "size": 42462,
+     "type": "image/svg+xml"
+    },
+    "mark.svg": {
+     "name": "mark.svg",
+     "blob": "09610e98bbbabee5cb430139c8e5bb18",
+     "size": 18609,
+     "type": "image/svg+xml"
+    },
+    "slogan-lettering.png": {
+     "name": "slogan-lettering.png",
+     "blob": "2507e0a24c8c59731230f72eb5091062",
+     "size": 531781,
+     "type": "image/png"
+    },
+    "wordmark-1color-ink.svg": {
+     "name": "wordmark-1color-ink.svg",
+     "blob": "5f8e3a28a089a5af6bd3d9a0616725d0",
+     "size": 33325,
+     "type": "image/svg+xml"
+    },
+    "wordmark-1color-paper.svg": {
+     "name": "wordmark-1color-paper.svg",
+     "blob": "803e4477cb74af4b85037fe5fedff84b",
+     "size": 33325,
+     "type": "image/svg+xml"
+    },
+    "icon-solid-ink.svg": {
+     "name": "icon-solid-ink.svg",
+     "blob": "3b4647db5887fe613c487f10f442e5b4",
+     "size": 4607,
+     "type": "image/svg+xml"
+    },
+    "icon-solid-paper.svg": {
+     "name": "icon-solid-paper.svg",
+     "blob": "1b28e97be8e6ed9d5083bbf13e2af938",
+     "size": 4607,
+     "type": "image/svg+xml"
+    },
+    "brand-palette.png": {
+     "name": "brand-palette.png",
+     "blob": "6a1e9471e6380c110dfa17727d9c6e4f",
+     "size": 2409980,
+     "type": "image/png"
+    }
+   }
+  },
+  "Mascot": {
+   "name": "Mascot",
+   "tile": "l",
+   "order": [
+    "character-sheet.png",
+    "mascot-16-styles.png",
+    "xiaoxing-curious.png",
+    "xiaoxing-happy.png",
+    "xiaoxing-difficult.png",
+    "xiaoxing-goodnight.png"
+   ],
+   "files": {
+    "character-sheet.png": {
+     "name": "character-sheet.png",
+     "blob": "b14bac0e43d8003d4cf8ca1a44742c90",
+     "size": 11256816,
+     "type": "image/png"
+    },
+    "mascot-16-styles.png": {
+     "name": "mascot-16-styles.png",
+     "blob": "f1555c651dccbb636ee0da1a9fe8e547",
+     "size": 9917733,
+     "type": "image/png"
+    },
+    "xiaoxing-curious.png": {
+     "name": "xiaoxing-curious.png",
+     "blob": "8407d1a34b93ce3722232a3abaedefbc",
+     "size": 982262,
+     "type": "image/png"
+    },
+    "xiaoxing-happy.png": {
+     "name": "xiaoxing-happy.png",
+     "blob": "d6b0a37663c8c59b025d54796c53a843",
+     "size": 1053010,
+     "type": "image/png"
+    },
+    "xiaoxing-difficult.png": {
+     "name": "xiaoxing-difficult.png",
+     "blob": "74fb02b047348c639fba18c9cb128089",
+     "size": 916545,
+     "type": "image/png"
+    },
+    "xiaoxing-goodnight.png": {
+     "name": "xiaoxing-goodnight.png",
+     "blob": "21fb395ffe893c36cad41812554919ec",
+     "size": 922266,
+     "type": "image/png"
+    }
+   }
+  },
+  "Social": {
+   "name": "Social",
+   "tile": "l",
+   "order": [
+    "kv.png",
+    "avatar.png",
+    "icon.png",
+    "banner.png",
+    "wechat-cover.png",
+    "xhs-cover.png",
+    "xhs-inner.png",
+    "story.png"
+   ],
+   "files": {
+    "kv.png": {
+     "name": "kv.png",
+     "blob": "31b5feb133cedba21a0622daadda63e0",
+     "size": 4356019,
+     "type": "image/png"
+    },
+    "avatar.png": {
+     "name": "avatar.png",
+     "blob": "a862c51334c8423cea85b0e46628fcef",
+     "size": 2474214,
+     "type": "image/png"
+    },
+    "icon.png": {
+     "name": "icon.png",
+     "blob": "09b1688d9f9a13bf9617acad11ae07e0",
+     "size": 1911992,
+     "type": "image/png"
+    },
+    "banner.png": {
+     "name": "banner.png",
+     "blob": "4a53832e6e821515d35341ed32ac07d8",
+     "size": 5661854,
+     "type": "image/png"
+    },
+    "wechat-cover.png": {
+     "name": "wechat-cover.png",
+     "blob": "14d1b1964d9e233e44eb5617639a934a",
+     "size": 2727795,
+     "type": "image/png"
+    },
+    "xhs-cover.png": {
+     "name": "xhs-cover.png",
+     "blob": "56d2610093acf3aad79144fe30452e5e",
+     "size": 4480948,
+     "type": "image/png"
+    },
+    "xhs-inner.png": {
+     "name": "xhs-inner.png",
+     "blob": "fc4ef907bf25df738db96cdfdef413e1",
+     "size": 2794828,
+     "type": "image/png"
+    },
+    "story.png": {
+     "name": "story.png",
+     "blob": "4c7b2c737679db0a96543eaf03b87122",
+     "size": 4392693,
+     "type": "image/png"
+    }
+   }
+  },
+  "Print": {
+   "name": "Print",
+   "tile": "m",
+   "order": [
+    "card-front.pdf",
+    "card-back.pdf",
+    "reading-ruler-bookmark.pdf",
+    "star-chart-a4.pdf"
+   ],
+   "files": {
+    "card-front.pdf": {
+     "name": "card-front.pdf",
+     "blob": "ccbb94b4e3bb13aec6132a6239e4f80e",
+     "size": 927341,
+     "type": "application/pdf"
+    },
+    "card-back.pdf": {
+     "name": "card-back.pdf",
+     "blob": "0385b6d1a81ed39d1b4d9a905126ee1f",
+     "size": 988983,
+     "type": "application/pdf"
+    },
+    "reading-ruler-bookmark.pdf": {
+     "name": "reading-ruler-bookmark.pdf",
+     "blob": "51247188c3342ec095b64b3cf2d9f93f",
+     "size": 2159597,
+     "type": "application/pdf"
+    },
+    "star-chart-a4.pdf": {
+     "name": "star-chart-a4.pdf",
+     "blob": "312ac3c8b50a92300e2cf6bbbcf357ce",
+     "size": 10534012,
+     "type": "application/pdf"
+    }
+   }
+  }
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-11-26T08:10:00Z",
+  "via": "Claude",
+  "note": "终版：孔版配色定稿、口号标题字、小星 16 款组合体系、全套社媒与印刷物料"
+ }
+}
